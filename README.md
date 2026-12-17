@@ -1,6 +1,12 @@
 # EstateFlow
 
-EstateFlow is a housing-market analytics project that takes Zillow home-value and rent data from raw monthly files through a repeatable Python and PostgreSQL pipeline into interactive web and Power BI market explorers. It is built around a simple standard: make the data traceable, make the comparisons understandable, and show where the data has limits.
+**Where are rents growing faster than home values?** Compare a ZIP code with its metro, state and the US, then trace the numbers back to Zillow's monthly files.
+
+[Explore the dashboard](https://yuvrajriyar.vercel.app/projects/estateflow/dashboard) · [Data checks](docs/current-data.md) · [Rebuild the pipeline](#run-the-pipeline)
+
+**462,410 matched monthly records · 8,424 ZIP codes · August 2026 snapshot**
+
+Python reshapes the source files, PostgreSQL matches each ZIP and month, and SQL checks the results before they reach Power BI and the web dashboard. Historical observations and experimental forecasts are shown separately.
 
 ## Use EstateFlow
 
